@@ -198,11 +198,23 @@ module.exports = {
 
       fontWeight: {
         regular: 'var(--sds-typography-body-font-weight-regular)',
+        strong: 'var(--sds-typography-body-font-weight-strong)',
         semibold: 'var(--sds-typography-heading-font-weight)',
         bold: 'var(--sds-typography-title-hero-font-weight)',
       },
 
       // ─── Size / Spacing ─────────────────────────────────────
+      spacing: {
+        'sds-200': 'var(--sds-size-space-200)',
+        'sds-300': 'var(--sds-size-space-300)',
+        'sds-400': 'var(--sds-size-space-400)',
+        'sds-600': 'var(--sds-size-space-600)',
+        'sds-800': 'var(--sds-size-space-800)',
+        'sds-1200': 'var(--sds-size-space-1200)',
+        'sds-1600': 'var(--sds-size-space-1600)',
+        'sds-4000': 'var(--sds-size-space-4000)',
+      },
+
       borderRadius: {
         sds: 'var(--sds-size-radius-400)',
       },

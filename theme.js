@@ -174,6 +174,7 @@ export const typography = {
 
   fontWeight: {
     regular: '400',
+    strong: '600',
     semibold: '600',
     bold: '700',
   },
@@ -183,10 +184,22 @@ export const typography = {
 
 export const size = {
   radius: {
+    200: '8px',
     400: '16px',
+    full: '9999px',
   },
   stroke: {
     border: '1px',
+  },
+  space: {
+    200: '8px',
+    300: '12px',
+    400: '16px',
+    600: '24px',
+    800: '32px',
+    1200: '48px',
+    1600: '64px',
+    4000: '160px',
   },
   depth: {
     0: '0px',
@@ -296,9 +309,22 @@ export const cssVariables = {
   '--sds-typography-code-font-weight': '400',
   '--sds-typography-code-size-base': '16px',
 
+  // Typography (추가)
+  '--sds-typography-body-font-weight-strong': '600',
+
   // Size
+  '--sds-size-radius-200': '8px',
   '--sds-size-radius-400': '16px',
+  '--sds-size-radius-full': '9999px',
   '--sds-size-stroke-border': '1px',
+  '--sds-size-space-200': '8px',
+  '--sds-size-space-300': '12px',
+  '--sds-size-space-400': '16px',
+  '--sds-size-space-600': '24px',
+  '--sds-size-space-800': '32px',
+  '--sds-size-space-1200': '48px',
+  '--sds-size-space-1600': '64px',
+  '--sds-size-space-4000': '160px',
   '--sds-size-depth-0': '0px',
   '--sds-size-depth-025': '1px',
   '--sds-size-depth-100': '4px',

@@ -112,6 +112,9 @@
   --sds-typography-code-font-weight: 400;
   --sds-typography-code-size-base: 16px;
 
+  /* ─── Typography (추가) ──────────────────────────── */
+  --sds-typography-body-font-weight-strong: 600;
+
   /* ─── Sizes ──────────────────────────────────────── */
   --sds-size-radius-200: 8px;
   --sds-size-radius-400: 16px;
@@ -119,6 +122,12 @@
   --sds-size-stroke-border: 1px;
   --sds-size-space-200: 8px;
   --sds-size-space-300: 12px;
+  --sds-size-space-400: 16px;
+  --sds-size-space-600: 24px;
+  --sds-size-space-800: 32px;
+  --sds-size-space-1200: 48px;
+  --sds-size-space-1600: 64px;
+  --sds-size-space-4000: 160px;
   --sds-size-depth-0: 0px;
   --sds-size-depth-025: 1px;
   --sds-size-depth-100: 4px;
